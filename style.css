@@ -390,3 +390,6 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
  #members .section-head h2{font-size:clamp(18px,5.6vw,24px)}
  html[lang="en"] #members .section-head h2{font-size:clamp(14px,4.6vw,20px);letter-spacing:-.05em}
 }
+/* Keep the Chinese lab-members summary on one line without clipping. */
+html[lang="zh-CN"] #members .section-intro{flex:0 1 430px;max-width:none;font-size:12px;line-height:1.55;letter-spacing:-.06em;white-space:nowrap}
+@media(max-width:700px){html[lang="zh-CN"] #members .section-intro{font-size:clamp(10px,3vw,12px)}}
