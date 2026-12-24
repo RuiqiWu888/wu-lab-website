@@ -357,3 +357,8 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
 .hero-art{height:auto;aspect-ratio:1672 / 941;background:#041f2e}
 .hero-illustration{object-fit:contain;object-position:center;background:#041f2e}
 @media(max-width:700px){.hero-art{height:auto;aspect-ratio:1672 / 941;margin-top:16px}}
+
+/* Slight edge crop keeps the MRI panels and brain network in view. */
+.hero-art{aspect-ratio:1.68 / 1}
+.hero-illustration{object-fit:cover;object-position:center}
+@media(max-width:700px){.hero-art{aspect-ratio:1.68 / 1}}
