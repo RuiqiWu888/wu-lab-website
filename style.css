@@ -372,3 +372,5 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
 .hero-art{aspect-ratio:1.493 / 1}
 .hero-illustration{object-fit:cover;object-position:62.5% center}
 @media(max-width:700px){.hero-art{aspect-ratio:1.493 / 1}.hero-illustration{object-position:62.5% center}}
+/* Requested larger institutional label and calcium-imaging method wording. */
+.hero-copy > .eyebrow{font-size:18px;line-height:1.35;letter-spacing:.06em}
