@@ -373,4 +373,12 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
 .hero-illustration{object-fit:cover;object-position:62.5% center}
 @media(max-width:700px){.hero-art{aspect-ratio:1.493 / 1}.hero-illustration{object-position:62.5% center}}
 /* Requested larger institutional label and calcium-imaging method wording. */
-.hero-copy > .eyebrow{font-size:15px;line-height:1.35;letter-spacing:.06em}
+.hero-copy > .eyebrow{font-size:12px;line-height:1.45;letter-spacing:.06em}
+/* Keep bilingual hero headlines deliberate and legible on phones. */
+.mobile-title-break{display:none}
+@media(max-width:700px){
+ html[lang="zh-CN"] .hero h1{font-size:clamp(21px,6.5vw,28px);line-height:1.36;letter-spacing:-.07em}
+ html[lang="zh-CN"] .hero h1 em{white-space:nowrap}
+ html[lang="en"] .hero h1{font-size:clamp(25px,8vw,31px);line-height:1.24;letter-spacing:-.05em}
+ .mobile-title-break{display:inline}
+}
