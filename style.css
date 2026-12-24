@@ -367,3 +367,8 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
 .hero-art{aspect-ratio:1.635 / 1}
 .hero-illustration{object-fit:cover;object-position:62.5% center}
 @media(max-width:700px){.hero-art{aspect-ratio:1.635 / 1}.hero-illustration{object-position:62.5% center}}
+
+/* Updated asymmetric crop: 10% left, 6% right on the original 1672×941 artwork. */
+.hero-art{aspect-ratio:1.493 / 1}
+.hero-illustration{object-fit:cover;object-position:62.5% center}
+@media(max-width:700px){.hero-art{aspect-ratio:1.493 / 1}.hero-illustration{object-position:62.5% center}}
