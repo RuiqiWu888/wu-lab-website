@@ -393,3 +393,9 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
 /* Keep the Chinese lab-members summary on one line without clipping. */
 html[lang="zh-CN"] #members .section-intro{flex:0 0 auto;max-width:none;font-size:14px;line-height:1.8;letter-spacing:normal;white-space:nowrap}
 @media(max-width:700px){html[lang="zh-CN"] #members .section-intro{display:block;width:100%;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin}}
+/* Match alumni subheadings and keep all four career metrics tidy on mobile. */
+.member-card .subgroup-title{font-size:15px;line-height:1.45}
+.alumni-master-names{white-space:nowrap}
+.hero-meta{flex-wrap:wrap;gap:16px 20px}
+.hero-meta span{min-width:0}
+@media(max-width:700px){.hero-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin-top:36px}}
