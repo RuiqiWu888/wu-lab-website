@@ -362,3 +362,8 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
 .hero-art{aspect-ratio:1.68 / 1}
 .hero-illustration{object-fit:cover;object-position:center}
 @media(max-width:700px){.hero-art{aspect-ratio:1.68 / 1}}
+
+/* Crop 5% from the left and 3% from the right while keeping the subject centered. */
+.hero-art{aspect-ratio:1.635 / 1}
+.hero-illustration{object-fit:cover;object-position:62.5% center}
+@media(max-width:700px){.hero-art{aspect-ratio:1.635 / 1}.hero-illustration{object-position:62.5% center}}
