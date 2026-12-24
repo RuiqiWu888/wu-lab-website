@@ -344,3 +344,11 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.45vw,34px);line-height:1.28;lett
  html[lang="en"] .hero h1{font-size:clamp(27px,7vw,30px);line-height:1.3}
  .people .role{font-size:13.5px;line-height:1.65}
 }
+
+/* Requested English headline and PI role sizes. */
+html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;letter-spacing:-.065em}
+.people .role{font-size:16px;line-height:1.6}
+@media(max-width:700px){
+ html[lang="en"] .hero h1{font-size:clamp(29px,8vw,33px);line-height:1.3}
+ .people .role{font-size:15px;line-height:1.6}
+}
