@@ -399,3 +399,4 @@ html[lang="zh-CN"] #members .section-intro{flex:0 0 auto;max-width:none;font-siz
 .hero-meta{flex-wrap:wrap;gap:16px 20px}
 .hero-meta span{min-width:0}
 @media(max-width:700px){.hero-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;margin-top:36px}}
+@media(max-width:700px){html[lang="en"] .alumni-master-names{white-space:normal}}
