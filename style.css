@@ -402,3 +402,5 @@ html[lang="zh-CN"] #members .section-intro{flex:0 0 auto;max-width:none;font-siz
 @media(max-width:700px){html[lang="en"] .alumni-master-names{white-space:normal}}
 .mobile-alumni-break{display:none}
 @media(max-width:700px){html[lang="en"] .mobile-alumni-break{display:inline}html[lang="en"] .desktop-alumni-dot{display:none}}
+.brandmark span{color:#268daf}
+.brandmark{font-size:24px}
