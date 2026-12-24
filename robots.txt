@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ruiqiwu888.github.io/wu-lab-website/sitemap.xml
