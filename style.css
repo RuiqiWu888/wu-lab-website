@@ -352,3 +352,8 @@ html[lang="en"] .hero h1{font-size:clamp(31px,2.6vw,36px);line-height:1.28;lette
  html[lang="en"] .hero h1{font-size:clamp(29px,8vw,33px);line-height:1.3}
  .people .role{font-size:15px;line-height:1.6}
 }
+
+/* Preserve the full wide MRI illustration instead of cropping its side panels. */
+.hero-art{height:auto;aspect-ratio:1672 / 941;background:#041f2e}
+.hero-illustration{object-fit:contain;object-position:center;background:#041f2e}
+@media(max-width:700px){.hero-art{height:auto;aspect-ratio:1672 / 941;margin-top:16px}}
