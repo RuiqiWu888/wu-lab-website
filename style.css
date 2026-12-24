@@ -336,3 +336,11 @@ html[lang="zh-CN"] .hero h1{font-size:clamp(32px,3.6vw,50px);letter-spacing:-.09
  .bio-honors span{font-size:12px}
  .section-head .eyebrow{font-size:11px}
 }
+
+/* Slightly enlarge the English hero title and PI role line. */
+html[lang="en"] .hero h1{font-size:clamp(31px,2.45vw,34px);line-height:1.28;letter-spacing:-.045em}
+.people .role{font-size:14px;line-height:1.65}
+@media(max-width:700px){
+ html[lang="en"] .hero h1{font-size:clamp(27px,7vw,30px);line-height:1.3}
+ .people .role{font-size:13.5px;line-height:1.65}
+}
