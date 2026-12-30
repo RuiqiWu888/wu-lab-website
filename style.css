@@ -404,3 +404,12 @@ html[lang="zh-CN"] #members .section-intro{flex:0 0 auto;max-width:none;font-siz
 @media(max-width:700px){html[lang="en"] .mobile-alumni-break{display:inline}html[lang="en"] .desktop-alumni-dot{display:none}}
 .brandmark span{color:#268daf}
 .brandmark{font-size:24px}
+
+/* Official PI portrait and faculty profile link */
+.people .bio-profile{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;gap:32px;margin-bottom:34px}
+.people .pi-portrait{display:block;width:190px;height:238px;object-fit:cover;object-position:center 30%;border:1px solid rgba(160,220,231,.42);border-radius:5px;box-shadow:0 18px 42px rgba(0,12,28,.24)}
+.people .bio-profile .bio-header{min-width:0;margin:0}
+.people .pi-profile-link{display:inline-flex;align-items:center;margin-top:4px;padding:8px 0;border-bottom:1px solid rgba(111,210,224,.45);color:#91dce6;font-size:11px;font-weight:600;letter-spacing:.015em;transition:color .2s,border-color .2s}
+.people .pi-profile-link:hover{color:#e0fbff;border-color:#e0fbff}
+@media(max-width:700px){.people .bio-profile{grid-template-columns:112px minmax(0,1fr);gap:18px;margin-bottom:24px;align-items:start}.people .pi-portrait{width:112px;height:148px;object-position:center 28%}.people .bio-profile .bio-header{margin:0}.people .bio-profile .bio h2,.people .bio h2{font-size:clamp(35px,8vw,46px)}.people .bio-profile .role{margin-bottom:10px}.people .pi-profile-link{font-size:10px}}
+@media(max-width:430px){.people .bio-profile{grid-template-columns:92px minmax(0,1fr);gap:14px}.people .pi-portrait{width:92px;height:124px}.people .bio-profile .bio h2,.people .bio h2{font-size:34px}.people .bio h2 small{display:block;margin:5px 0 0;font-size:10px}}
